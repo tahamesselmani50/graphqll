@@ -1,0 +1,26 @@
+[
+  {
+    "id": "8277db32-239d-4d5d-a51b-96e890a31933",
+    "name": "Ali",
+    "email": "ali1777310771@test.com",
+    "password": "1234"
+  },
+  {
+    "id": "f749b0cf-075d-4a7e-93d6-a7496ccc8a36",
+    "name": "Amira K",
+    "email": "amira.1777124122699@example.com",
+    "password": "graphql123"
+  },
+  {
+    "id": "44a94b07-c340-4b7c-9c22-f711a8637fa0",
+    "name": "Sara Hamdi Updated",
+    "email": "sara.updated.1777124122699@example.com",
+    "password": "updated-pass"
+  },
+  {
+    "id": "18f91e57-9d65-48ec-baa3-920100075fac",
+    "name": "Sara",
+    "email": "sara1777310794@test.com",
+    "password": "1234"
+  }
+]
